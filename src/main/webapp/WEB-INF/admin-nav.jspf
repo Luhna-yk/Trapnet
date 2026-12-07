@@ -1,0 +1,6 @@
+<div class="subnav">
+  <a href="${pageContext.request.contextPath}/admin/users">Users</a>
+  <a href="${pageContext.request.contextPath}/admin/bans">Banned IPs</a>
+  <a href="${pageContext.request.contextPath}/admin/rules">Rules</a>
+  <a href="${pageContext.request.contextPath}/admin/templates">Templates</a>
+</div>

@@ -1,0 +1,22 @@
+<header class="topbar">
+  <a class="brand" href="${pageContext.request.contextPath}/app/dashboard">TrapNet</a>
+  <nav>
+    <a href="${pageContext.request.contextPath}/app/dashboard">Dashboard</a>
+    <a href="${pageContext.request.contextPath}/app/decoys">My Decoys</a>
+    <c:if test="${sessionScope.user.role == 'ADMIN'}">
+      <a href="${pageContext.request.contextPath}/admin/users">Admin</a>
+    </c:if>
+  </nav>
+  <div class="userbox">
+    <span><c:out value="${sessionScope.user.username}"/></span>
+    <form method="post" action="${pageContext.request.contextPath}/app/theme">
+      <input type="hidden" name="csrf" value="${sessionScope.csrf}">
+      <input type="hidden" name="mode" value="${cookie.theme.value == 'light' ? 'dark' : 'light'}">
+      <button class="secondary" type="submit">${cookie.theme.value == 'light' ? 'Dark' : 'Light'} mode</button>
+    </form>
+    <form method="post" action="${pageContext.request.contextPath}/logout">
+      <input type="hidden" name="csrf" value="${sessionScope.csrf}">
+      <button class="secondary" type="submit">Log out</button>
+    </form>
+  </div>
+</header>
