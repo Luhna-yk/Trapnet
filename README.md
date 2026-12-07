@@ -39,7 +39,7 @@ Trapnet is a Java web application for deploying decoy endpoints and reviewing th
 4. Import the project into Eclipse as an existing Dynamic Web Project and configure a Tomcat 9 runtime with Java 17.
 5. Add the project to the Tomcat server and start the server. Open `http://localhost:8080/Trapnet/`.
 
-The application depends on the libraries in `src/main/webapp/WEB-INF/lib`. The database must contain the tables and columns referenced in `src/main/java/com/trapnet/dao`.
+The application depends on the libraries in `src/main/webapp/WEB-INF/lib`. The Servlet API JAR in `lib/` is for compilation only; Tomcat supplies the Servlet API at runtime. The database must contain the tables and columns referenced in `src/main/java/com/trapnet/dao`.
 
 ## Project layout
 
